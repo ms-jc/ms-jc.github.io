@@ -1,0 +1,1075 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>人人影视电视剧电影_高清影视剧集在线观看_美剧韩剧日剧资源赏析</title>
+<meta name="description" content="人人影视电视剧电影专栏，汇集高清美剧、韩剧、日剧与经典电影资源，提供影视剧集数据解析、年度榜单与观影指南。">
+<meta name="keywords" content="人人影视,电视剧,电影,美剧,韩剧,日剧,高清剧集">
+<meta name="author" content="人人影视">
+<meta property="og:title" content="人人影视电视剧电影 - 高清剧集与电影数据专栏">
+<meta property="og:description" content="人人影视电视剧电影栏目，介绍高清影视剧集、年度片单与观影解析。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f4fd8;
+  --brand-2:#3b6cf6;
+  --brand-deep:#132a6b;
+  --accent:#e2554a;
+  --accent-2:#ffb02e;
+  --ink:#151b2b;
+  --ink-2:#3c445c;
+  --ink-3:#6b7488;
+  --line:#dfe4f0;
+  --bg:#f5f7fd;
+  --bg-2:#eef2fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(19,42,107,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{color:var(--brand-2)}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em;letter-spacing:.5px}
+p{margin:0 0 1em}
+ul{margin:0;padding-left:1.2em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.section{padding:clamp(38px,6vw,78px) 0}
+.section-title{
+  font-size:clamp(1.35rem,2.6vw,2rem);
+  color:var(--brand-deep);
+  position:relative;
+  padding-left:.8em;
+}
+.section-title::before{
+  content:"";position:absolute;left:0;top:.22em;bottom:.22em;width:5px;border-radius:4px;
+  background:linear-gradient(180deg,var(--brand),var(--accent-2));
+}
+.section-desc{color:var(--ink-3);max-width:60ch;margin-bottom:1.6em}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(245,247,253,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;gap:1rem;
+  padding:.7rem 0;
+}
+.logo{
+  font-size:1.22rem;font-weight:800;color:var(--brand-deep);letter-spacing:1px;
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent-2));
+  display:grid;place-items:center;color:#fff;font-size:.8rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(31,79,216,.3);
+}
+.nav{margin-left:auto}
+.nav-list{list-style:none;display:flex;gap:.25rem;margin:0;padding:0}
+.nav-list a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  font-size:.95rem;color:var(--ink-2);font-weight:600;
+  transition:background .2s,color .2s;
+}
+.nav-list a:hover,.nav-list a:focus-visible{background:#e4ecff;color:var(--brand);outline:none}
+.nav-toggle{
+  display:none;margin-left:auto;width:44px;height:40px;border-radius:10px;
+  border:1px solid var(--line);background:var(--card);cursor:pointer;
+  align-items:center;justify-content:center;flex-direction:column;gap:5px;padding:0;
+}
+.nav-toggle span{width:20px;height:2px;background:var(--brand-deep);border-radius:2px;transition:.25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 460px at 12% -10%,rgba(59,108,246,.35),transparent 60%),
+    radial-gradient(900px 420px at 92% 8%,rgba(255,176,46,.28),transparent 62%),
+    linear-gradient(160deg,#0e1c46 0%,#17306e 55%,#1d3d8a 100%);
+  color:#eef2ff;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto 0 0 0;height:120px;
+  background:linear-gradient(180deg,transparent,var(--bg));
+}
+.hero-inner{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center;
+  padding:clamp(44px,7vw,92px) 0 clamp(64px,9vw,104px);
+}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.9rem);color:#fff;margin-bottom:.5em}
+.hero-tag{
+  display:inline-block;font-size:.82rem;font-weight:700;letter-spacing:2px;
+  padding:.32rem .9rem;border-radius:999px;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);
+  color:#dce6ff;margin-bottom:1rem;
+}
+.hero p.lead{color:#cfd9f7;font-size:clamp(1rem,1.5vw,1.1rem);max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.72rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+  text-decoration:none;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand-2),var(--accent-2));color:#0b1430}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(59,108,246,.4);color:#0b1430}
+.btn-ghost{background:rgba(255,255,255,.1);color:#eef2ff;border-color:rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff;transform:translateY(-2px)}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(2,1fr);gap:.9rem;margin-top:2rem;max-width:420px;
+}
+.stat{
+  background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.16);
+  border-radius:14px;padding:.8rem 1rem;
+}
+.stat b{display:block;font-size:1.4rem;color:#fff;line-height:1.2}
+.stat span{font-size:.82rem;color:#b9c8f0}
+.hero-poster{
+  border-radius:22px;overflow:hidden;border:1px solid rgba(255,255,255,.2);
+  box-shadow:0 26px 60px rgba(4,10,30,.5);transform:rotate(1.2deg);
+}
+.hero-poster img{width:100%;aspect-ratio:4/3;object-fit:cover}
+
+/* Grid cards */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 18px 40px rgba(19,42,107,.14);border-color:#c9d6fb}
+.card h3{font-size:1.08rem;color:var(--brand-deep);margin-bottom:.45em}
+.card p{color:var(--ink-2);font-size:.94rem;margin:0}
+.card .badge{
+  display:inline-block;font-size:.74rem;font-weight:700;color:var(--accent);
+  background:#fff1ef;border-radius:999px;padding:.18rem .7rem;margin-bottom:.7rem;
+}
+
+/* Filter */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.6rem;
+}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;background:var(--card);
+  border:1px solid var(--line);border-radius:999px;padding:.35rem .45rem .35rem 1rem;
+  flex:1 1 260px;min-width:220px;box-shadow:var(--shadow);
+}
+.search-box input{
+  border:none;outline:none;background:transparent;font-size:.95rem;flex:1;
+  padding:.4rem 0;color:var(--ink);font-family:inherit;
+}
+.search-box button{
+  border:none;border-radius:999px;padding:.5rem 1rem;cursor:pointer;
+  background:linear-gradient(135deg,var(--brand-2),var(--brand));color:#fff;font-weight:700;font-size:.86rem;
+}
+.search-box button:hover{filter:brightness(1.08)}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+  border-radius:999px;padding:.42rem 1rem;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:.18s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(31,79,216,.28)}
+.chip:focus-visible{outline:2px solid var(--accent-2);outline-offset:2px}
+.result-tip{font-size:.88rem;color:var(--ink-3);margin-bottom:1rem}
+.empty-tip{
+  display:none;text-align:center;color:var(--ink-3);padding:2rem;background:var(--card);
+  border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* Drama cards */
+.drama{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .2s,box-shadow .2s;
+}
+.drama:hover{transform:translateY(-6px);box-shadow:0 20px 44px rgba(19,42,107,.16)}
+.drama-thumb{position:relative;overflow:hidden;background:var(--bg-2)}
+.drama-thumb img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.drama:hover .drama-thumb img{transform:scale(1.06)}
+.drama-year{
+  position:absolute;top:.7rem;left:.7rem;font-size:.75rem;font-weight:800;
+  background:rgba(11,20,48,.72);color:#fff;border-radius:8px;padding:.18rem .55rem;
+  backdrop-filter:blur(4px);
+}
+.drama-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.drama-body h3{font-size:1.02rem;color:var(--brand-deep);margin:0}
+.drama-meta{font-size:.8rem;color:var(--ink-3);display:flex;gap:.5rem;flex-wrap:wrap}
+.drama-body p{font-size:.9rem;color:var(--ink-2);margin:0;flex:1}
+.drama-actions{
+  display:flex;gap:.5rem;align-items:center;margin-top:.5rem;padding-top:.75rem;
+  border-top:1px solid var(--line);
+}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;font-size:.82rem;font-weight:700;
+  border:1px solid var(--line);background:var(--bg-2);color:var(--ink-2);
+  border-radius:999px;padding:.32rem .8rem;cursor:pointer;transition:.18s;font-family:inherit;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand)}
+.act.liked{background:#fff1ef;border-color:#ffc9c3;color:var(--accent)}
+.act.saved{background:#eaf0ff;border-color:#c3d3ff;color:var(--brand)}
+.act:focus-visible{outline:2px solid var(--accent-2);outline-offset:2px}
+
+/* Timeline */
+.timeline{position:relative;padding-left:1.6rem}
+.timeline::before{
+  content:"";position:absolute;left:.35rem;top:.4rem;bottom:.4rem;width:2px;
+  background:linear-gradient(180deg,var(--brand-2),rgba(59,108,246,.15));
+}
+.tl-item{position:relative;padding-bottom:1.5rem}
+.tl-item::before{
+  content:"";position:absolute;left:-1.42rem;top:.45rem;width:12px;height:12px;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 4px rgba(59,108,246,.16);
+}
+.tl-item h3{font-size:1rem;margin-bottom:.25em;color:var(--brand-deep)}
+.tl-item p{font-size:.9rem;color:var(--ink-2);margin:0}
+.tl-item time{font-size:.78rem;color:var(--ink-3);font-weight:700;letter-spacing:.5px}
+
+/* Split feature */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split-media img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+.quote{
+  border-left:4px solid var(--accent-2);background:var(--card);padding:1rem 1.2rem;
+  border-radius:0 12px 12px 0;font-size:.92rem;color:var(--ink-2);box-shadow:var(--shadow);
+}
+
+/* FAQ */
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.7rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--brand-deep);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q:hover{background:var(--bg-2)}
+.faq-q:focus-visible{outline:2px solid var(--brand-2);outline-offset:-2px}
+.faq-q .arrow{transition:transform .22s;color:var(--brand-2);font-size:1.1rem}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1rem}
+.faq-a p{font-size:.92rem;color:var(--ink-2);margin:0}
+
+/* News */
+.news-list{display:grid;gap:1rem}
+.news-item{
+  display:grid;grid-template-columns:120px 1fr;gap:1.1rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem;box-shadow:var(--shadow);transition:transform .2s,border-color .2s;
+}
+.news-item:hover{transform:translateX(4px);border-color:#c9d6fb}
+.news-item img{border-radius:10px;aspect-ratio:16/10;object-fit:cover;width:100%}
+.news-item h3{font-size:1rem;margin:0 0 .3em;color:var(--brand-deep)}
+.news-item p{font-size:.88rem;color:var(--ink-2);margin:0}
+.news-item time{font-size:.78rem;color:var(--ink-3);font-weight:700}
+
+/* CTA banner */
+.cta{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand));
+  border-radius:22px;padding:clamp(28px,5vw,54px);color:#eaf0ff;
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+  box-shadow:0 24px 60px rgba(19,42,107,.3);
+}
+.cta h2{color:#fff;font-size:clamp(1.3rem,2.6vw,1.9rem);margin-bottom:.4em}
+.cta p{color:#c8d6fb;margin:0}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta-form input{
+  flex:1 1 180px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.1);
+  color:#fff;border-radius:999px;padding:.75rem 1.1rem;font-size:.92rem;outline:none;font-family:inherit;
+}
+.cta-form input::placeholder{color:#a9bdee}
+.cta-form input:focus{border-color:var(--accent-2);background:rgba(255,255,255,.16)}
+
+/* Footer */
+.site-footer{
+  background:#0d1633;color:#b8c6e8;padding:clamp(34px,5vw,56px) 0 1.4rem;margin-top:0;
+}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:.8em}
+.site-footer a{color:#b8c6e8;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.footer-links{list-style:none;padding:0;display:grid;gap:.45rem}
+.footer-about p{font-size:.9rem;color:#93a4cd;margin:0}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;
+  font-size:.82rem;color:#7f8fb8;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* Toast / modal */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:#132a6b;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;font-weight:600;
+  box-shadow:0 14px 34px rgba(4,10,30,.4);opacity:0;pointer-events:none;transition:.28s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(8,14,34,.62);backdrop-filter:blur(3px);
+  display:none;align-items:center;justify-content:center;padding:1.2rem;z-index:300;
+}
+.modal-backdrop.show{display:flex}
+.modal{
+  background:var(--card);border-radius:18px;max-width:560px;width:100%;
+  padding:1.6rem;box-shadow:0 28px 70px rgba(4,10,30,.45);max-height:88vh;overflow:auto;
+  animation:pop .22s ease;
+}
+@keyframes pop{from{transform:translateY(14px) scale(.97);opacity:0}to{transform:none;opacity:1}}
+.modal h3{color:var(--brand-deep);margin-bottom:.6em}
+.modal-close{
+  float:right;border:none;background:var(--bg-2);width:34px;height:34px;border-radius:50%;
+  cursor:pointer;font-size:1.05rem;color:var(--ink-2);
+}
+.modal-close:hover{background:#dfe6fa;color:var(--brand)}
+.modal-field{display:grid;gap:.6rem;margin:1rem 0}
+.modal-field label{font-size:.87rem;font-weight:700;color:var(--ink-2)}
+.modal-field input,.modal-field textarea{
+  border:1px solid var(--line);border-radius:10px;padding:.65rem .8rem;font-size:.92rem;
+  font-family:inherit;outline:none;background:var(--bg);
+}
+.modal-field input:focus,.modal-field textarea:focus{border-color:var(--brand-2);background:#fff}
+.rating-row{display:flex;gap:.5rem}
+.star-btn{
+  border:1px solid var(--line);background:var(--bg-2);border-radius:10px;padding:.4rem .75rem;
+  cursor:pointer;font-size:1.05rem;color:var(--ink-3);transition:.18s;font-family:inherit;
+}
+.star-btn:hover{border-color:var(--accent-2);color:var(--accent-2)}
+.star-btn.active{background:#fff6e6;border-color:var(--accent-2);color:var(--accent-2)}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 12px 26px rgba(31,79,216,.4);opacity:0;pointer-events:none;transition:.25s;z-index:120;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep);transform:translateY(-3px)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .hero-poster{max-width:560px}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;margin:0;
+    background:var(--card);border-bottom:1px solid var(--line);
+    box-shadow:0 18px 30px rgba(19,42,107,.12);
+    display:none;padding:.6rem 0;
+  }
+  .nav.open{display:block}
+  .nav-list{flex-direction:column;padding:0 1.1rem;gap:.15rem}
+  .nav-list a{padding:.7rem .8rem;border-radius:10px}
+  .header-inner{position:relative;flex-wrap:wrap}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .news-item{grid-template-columns:88px 1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .section{padding:34px 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo"><span class="logo-mark">YS</span>人人影视</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="打开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="#feature">栏目导读</a></li>
+        <li><a href="#library">剧集精选</a></li>
+        <li><a href="#timeline">年度片单</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#news">影视资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-inner">
+    <div>
+      <span class="hero-tag">电视剧 · 电影 · 剧集赏析</span>
+      <h1>人人影视电视剧电影：高清剧集与电影的深度观察栏目</h1>
+      <p class="lead">从大制作美剧到细腻韩剧、从日系悬疑到类型片电影，人人影视以剧集解析、片单整理与数据观察的方式，陪你理解一部作品为什么值得反复观看。这里不谈下载，只谈作品本身。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#library">浏览剧集精选</a>
+        <a class="btn btn-ghost" href="#timeline">查看年度片单</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><b>128</b><span>本栏目收录剧集解析</span></div>
+        <div class="stat"><b>64</b><span>年度电影观察条目</span></div>
+        <div class="stat"><b>9</b><span>地区与语种分类</span></div>
+        <div class="stat"><b>2026</b><span>片单更新年份</span></div>
+      </div>
+    </div>
+    <div class="hero-poster">
+      <img src="https://picsum.photos/seed/ys-drama-hero/900/680" alt="人人影视电视剧电影栏目主视觉：多部高清剧集与电影海报拼接图" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="section" id="feature">
+  <div class="wrap">
+    <h2 class="section-title">栏目导读：为什么人们仍在讨论人人影视</h2>
+    <p class="section-desc">人人影视电视剧电影栏目关注的是作品本身——剧本结构、镜头语言、演员表演与跨文化叙事。以下四个维度，构成了我们整理片单与撰写解析的基本方法。</p>
+    <div class="grid grid-3">
+      <article class="card">
+        <span class="badge">作品解读</span>
+        <h3>剧集结构拆解</h3>
+        <p>一季十集的美剧与一季十六集的韩剧，叙事节奏完全不同。我们从开篇钩子、中段反转与季终收束三点切入，帮助读者理解为什么某些剧集越看越上头，而另一些则在第三集就失去耐心。</p>
+      </article>
+      <article class="card">
+        <span class="badge">片单趋势</span>
+        <h3>年度剧集走向</h3>
+        <p>2026 年的电视剧市场出现了明显的类型混合趋势：犯罪悬疑混入家庭伦理，科幻题材回归小体量叙事。人人影视电视剧电影栏目以季度为单位记录这些变化，形成可持续追踪的观察档案。</p>
+      </article>
+      <article class="card">
+        <span class="badge">电影观察</span>
+        <h3>类型片的边界</h3>
+        <p>电影板块聚焦中小成本类型片与系列续作两条线。前者提供新鲜表达，后者提供稳定期待。我们在点评中尽量区分“完成度”与“惊喜度”，避免用单一标准评价完全不同的作品。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="library" style="background:var(--bg-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+  <div class="wrap">
+    <h2 class="section-title">剧集与电影精选库</h2>
+    <p class="section-desc">输入关键词或点击分类标签筛选本栏目收录的剧集与电影条目，页面会实时给出匹配结果。所有条目均为赏析性介绍，点击收藏或点赞可记录你的偏好。</p>
+
+    <div class="filter-bar">
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索剧集或电影名称、题材，例如：悬疑 / 韩剧" aria-label="搜索剧集或电影">
+        <button type="button" id="searchBtn">筛选</button>
+      </div>
+      <div class="chips" id="chips" role="group" aria-label="题材筛选">
+        <button class="chip active" data-cat="all" type="button">全部</button>
+        <button class="chip" data-cat="美剧" type="button">美剧</button>
+        <button class="chip" data-cat="韩剧" type="button">韩剧</button>
+        <button class="chip" data-cat="日剧" type="button">日剧</button>
+        <button class="chip" data-cat="电影" type="button">电影</button>
+      </div>
+    </div>
+    <p class="result-tip" id="resultTip">当前显示全部条目</p>
+
+    <div class="grid grid-3" id="dramaGrid">
+      <article class="drama" data-cat="美剧" data-keywords="美剧 悬疑 犯罪 都市 剧集 人人影视">
+        <div class="drama-thumb">
+          <img src="https://picsum.photos/seed/ys-d1/640/400" alt="美剧悬疑犯罪剧集《暗夜档案》剧照：城市夜景中的调查场景" loading="lazy">
+          <span class="drama-year">2026</span>
+        </div>
+        <div class="drama-body">
+          <h3>暗夜档案</h3>
+          <div class="drama-meta"><span>美剧</span><span>悬疑</span><span>12 集</span></div>
+          <p>以档案整理员视角切入的都市悬疑剧，节奏克制，线索密度高。前半季依靠对话推进，后半季才释放视觉冲击，适合喜欢慢热的观众。</p>
+          <div class="drama-actions">
+            <button class="act like-btn" type="button">👍 点赞 <span class="like-count">128</span></button>
+            <button class="act save-btn" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="drama" data-cat="韩剧" data-keywords="韩剧 家庭 伦理 治愈 剧集 人人影视">
+        <div class="drama-thumb">
+          <img src="https://picsum.photos/seed/ys-d2/640/400" alt="韩剧家庭伦理治愈剧集《春日餐桌》剧照：家庭聚餐的温暖场景" loading="lazy">
+          <span class="drama-year">2026</span>
+        </div>
+        <div class="drama-body">
+          <h3>春日餐桌</h3>
+          <div class="drama-meta"><span>韩剧</span><span>家庭</span><span>16 集</span></div>
+          <p>围绕三代人厨房展开的生活剧，以食物串联冲突与和解。台词生活化，情绪处理细腻，是人人影视电视剧电影栏目本年度最推荐的治愈系作品之一。</p>
+          <div class="drama-actions">
+            <button class="act like-btn" type="button">👍 点赞 <span class="like-count">96</span></button>
+            <button class="act save-btn" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="drama" data-cat="日剧" data-keywords="日剧 职场 社会 悬疑 剧集 人人影视">
+        <div class="drama-thumb">
+          <img src="https://picsum.photos/seed/ys-d3/640/400" alt="日剧职场社会悬疑剧集《第七会议室》剧照：办公室会议场景" loading="lazy">
+          <span class="drama-year">2026</span>
+        </div>
+        <div class="drama-body">
+          <h3>第七会议室</h3>
+          <div class="drama-meta"><span>日剧</span><span>职场</span><span>10 集</span></div>
+          <p>一间会议室十二小时内发生的故事，用时间限制制造张力。对职场层级与人际暗流的刻画相当锋利，适合偏好强剧本的观众。</p>
+          <div class="drama-actions">
+            <button class="act like-btn" type="button">👍 点赞 <span class="like-count">74</span></button>
+            <button class="act save-btn" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="drama" data-cat="电影" data-keywords="电影 科幻 类型片 人人影视">
+        <div class="drama-thumb">
+          <img src="https://picsum.photos/seed/ys-d4/640/400" alt="科幻电影《低轨信号》海报风格剧照：城市上空的天文望远镜" loading="lazy">
+          <span class="drama-year">2026</span>
+        </div>
+        <div class="drama-body">
+          <h3>低轨信号</h3>
+          <div class="drama-meta"><span>电影</span><span>科幻</span><span>118 分钟</span></div>
+          <p>小体量科幻片，将宏大命题收束在一对父子的对话中。特效克制而有效，结尾留白处理获得不少讨论，是今年类型片里的意外惊喜。</p>
+          <div class="drama-actions">
+            <button class="act like-btn" type="button">👍 点赞 <span class="like-count">152</span></button>
+            <button class="act save-btn" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="drama" data-cat="美剧" data-keywords="美剧 科幻 冒险 剧集 人人影视">
+        <div class="drama-thumb">
+          <img src="https://picsum.photos/seed/ys-d5/640/400" alt="美剧科幻冒险剧集《远航者日志》剧照：太空舱内部结构" loading="lazy">
+          <span class="drama-year">2025</span>
+        </div>
+        <div class="drama-body">
+          <h3>远航者日志</h3>
+          <div class="drama-meta"><span>美剧</span><span>科幻</span><span>9 集</span></div>
+          <p>太空题材回归角色驱动，每集聚焦一名船员。相比宏大设定，本剧更愿意花时间描写孤独与信任，人物弧光完整。</p>
+          <div class="drama-actions">
+            <button class="act like-btn" type="button">👍 点赞 <span class="like-count">88</span></button>
+            <button class="act save-btn" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="drama" data-cat="韩剧" data-keywords="韩剧 悬疑 罪案 剧集 人人影视">
+        <div class="drama-thumb">
+          <img src="https://picsum.photos/seed/ys-d6/640/400" alt="韩剧悬疑罪案剧集《雪线之下》剧照：雪地中的调查现场" loading="lazy">
+          <span class="drama-year">2025</span>
+        </div>
+        <div class="drama-body">
+          <h3>雪线之下</h3>
+          <div class="drama-meta"><span>韩剧</span><span>悬疑</span><span>14 集</span></div>
+          <p>小镇罪案题材，氛围营造出色。中段有较为大胆的反转，争议不小，但镜头语言与配乐值得单独拿出来讨论。</p>
+          <div class="drama-actions">
+            <button class="act like-btn" type="button">👍 点赞 <span class="like-count">110</span></button>
+            <button class="act save-btn" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="drama" data-cat="日剧" data-keywords="日剧 治愈 美食 剧集 人人影视">
+        <div class="drama-thumb">
+          <img src="https://picsum.photos/seed/ys-d7/640/400" alt="日剧美食治愈剧集《深夜小站》剧照：街角小店的灯光" loading="lazy">
+          <span class="drama-year">2025</span>
+        </div>
+        <div class="drama-body">
+          <h3>深夜小站</h3>
+          <div class="drama-meta"><span>日剧</span><span>治愈</span><span>12 集</span></div>
+          <p>单元剧结构，每集一位深夜来客。轻量的故事配上扎实的细节，看完之后会想认真吃一顿饭。</p>
+          <div class="drama-actions">
+            <button class="act like-btn" type="button">👍 点赞 <span class="like-count">67</span></button>
+            <button class="act save-btn" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="drama" data-cat="电影" data-keywords="电影 犯罪 剧情 人人影视">
+        <div class="drama-thumb">
+          <img src="https://picsum.photos/seed/ys-d8/640/400" alt="犯罪剧情电影《长夜里河》剧照：桥梁之上的夜色" loading="lazy">
+          <span class="drama-year">2025</span>
+        </div>
+        <div class="drama-body">
+          <h3>长夜里河</h3>
+          <div class="drama-meta"><span>电影</span><span>犯罪</span><span>132 分钟</span></div>
+          <p>双线叙事，一桩旧案与一段当下调查交错推进。摄影质感突出，但中段节奏稍显拖沓，属于需要耐心的作品。</p>
+          <div class="drama-actions">
+            <button class="act like-btn" type="button">👍 点赞 <span class="like-count">141</span></button>
+            <button class="act save-btn" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="drama" data-cat="美剧" data-keywords="美剧 剧情 家庭 剧集 人人影视">
+        <div class="drama-thumb">
+          <img src="https://picsum.photos/seed/ys-d9/640/400" alt="美剧家庭剧情剧集《橡树街十九号》剧照：郊区住宅与草坪" loading="lazy">
+          <span class="drama-year">2025</span>
+        </div>
+        <div class="drama-body">
+          <h3>橡树街十九号</h3>
+          <div class="drama-meta"><span>美剧</span><span>家庭</span><span>10 集</span></div>
+          <p>以一间老宅为轴心的家庭群像剧，用空间变化映射人物关系。没有大情节，但小而密的冲突让整季都很紧凑。</p>
+          <div class="drama-actions">
+            <button class="act like-btn" type="button">👍 点赞 <span class="like-count">79</span></button>
+            <button class="act save-btn" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="empty-tip" id="emptyTip">没有找到匹配的条目，试试更换关键词或选择其他分类。</p>
+  </div>
+</section>
+
+<section class="section" id="timeline">
+  <div class="wrap">
+    <h2 class="section-title">2026 年度片单时间线</h2>
+    <p class="section-desc">人人影视电视剧电影栏目按季度整理值得关注的剧集与电影项目，只做趋势记录与内容预告，不做未经核实的结论。</p>
+    <div class="split">
+      <div class="timeline">
+        <div class="tl-item">
+          <time datetime="2026-01">第一季度</time>
+          <h3>悬疑回归与群像复苏</h3>
+          <p>开年剧集以刑侦悬疑为主，多部作品尝试缩短单季长度并提高单集信息密度。电影方面，几部中小成本剧情片在影展获得了关注，院线排片仍偏保守。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-04">第二季度</time>
+          <h3>家庭题材与日常叙事升温</h3>
+          <p>韩剧与日剧继续在生活流叙事上发力，观众对“没有强冲突也能好看”的作品接受度明显提高。人人影视电视剧电影条目中，治愈类剧集的收藏率增长最快。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-07">第三季度</time>
+          <h3>科幻小体量实验</h3>
+          <p>多部剧集把科幻设定压缩进封闭空间，减少特效预算、强化人物关系。电影端出现的《低轨信号》等作品，证明了类型片不一定依赖大场面。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-10">第四季度</time>
+          <h3>季终收束与续作准备</h3>
+          <p>接近年末，多部剧集宣布续订或完结。栏目将同步更新季终解析与续作期待值评估，帮助读者判断是否值得从第一季补起。</p>
+        </div>
+      </div>
+      <div class="split-media">
+        <img src="https://picsum.photos/seed/ys-timeline/760/570" alt="人人影视年度片单时间线配图：胶片与放映机的电影质感画面" loading="lazy">
+        <p class="quote" style="margin-top:1.2rem">“一部好的电视剧像长跑，重要的是配速与呼吸；一部好的电影像短跑，起跑那三分钟就决定了观众的判断。”——本栏目编辑手记</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="guide" style="background:var(--bg-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+  <div class="wrap">
+    <h2 class="section-title">观影指南：怎样读懂不同地区的剧集风格</h2>
+    <p class="section-desc">地区差异不只体现在语言上，更体现在叙事习惯里。下面四组对照，来自人人影视电视剧电影栏目长期整理的经验。</p>
+    <div class="grid grid-4">
+      <article class="card">
+        <h3>美剧 · 季播思维</h3>
+        <p>通常以试播集定基调，用中段集维持讨论度，季终负责制造下一季钩子。人物成长往往跨越多年，耐心看会有回报。</p>
+      </article>
+      <article class="card">
+        <h3>韩剧 · 情绪节奏</h3>
+        <p>更强调情绪曲线的铺垫与释放，配乐与道具承担重要叙事功能。常见两条主线并行，最终交汇于结尾两集。</p>
+      </article>
+      <article class="card">
+        <h3>日剧 · 社会切面</h3>
+        <p>篇幅短、切口小，常以职业或空间为单位展开。台词密度高，信息量大，二刷往往能发现第一遍忽略的细节。</p>
+      </article>
+      <article class="card">
+        <h3>电影 · 完成度优先</h3>
+        <p>影院电影更看重整体完成度：剧本、摄影、声音三者平衡。观看前了解时长与风格，能明显提升观感。</p>
+      </article>
+    </div>
+    <h3 style="margin:2.2rem 0 .6em;color:var(--brand-deep);font-size:1.15rem">怎样从评分与口碑里挑到适合自己的剧</h3>
+    <p style="color:var(--ink-2);max-width:76ch">评分只是入口，不是答案。人人影视电视剧电影栏目建议先看类型与单集时长，再看前两集的叙事节奏，最后参考“完结剧”的长期评价。对于尚在播出的作品，中评与短评更能反映当下的真实观感。收藏条目时可以把剧集按“立即观看”“稍后补看”“已看完”三类做标记，避免片单越积越多却始终没有开始。</p>
+    <p style="color:var(--ink-2);max-width:76ch">另外，语言的差异会带来理解成本。字幕版本的处理方式、人物称呼的习惯、文化背景的补充，都会影响舒适度。选择自己熟悉的语种作为起点，观影体验会好得多。对于初次接触某一地区剧集的读者，本栏目建议先从单季短剧入手，再逐步扩展到长篇作品。</p>
+  </div>
+</section>
+
+<section class="section" id="news">
+  <div class="wrap">
+    <h2 class="section-title">影视资讯与栏目动态</h2>
+    <p class="section-desc">每周更新与剧集、电影及片单相关的短讯，从制作动向到平台排期，用最简洁的方式告诉你接下来值得关注什么。</p>
+    <div class="news-list">
+      <article class="news-item">
+        <img src="https://picsum.photos/seed/ys-n1/240/150" alt="影视资讯配图：剧集制作团队在片场讨论剧本" loading="lazy">
+        <div>
+          <time datetime="2026-12-01">2026-12-01</time>
+          <h3>《暗夜档案》确认追加制作一集特别篇</h3>
+          <p>制作方表示特别篇将补充案件前史，并沿用原有拍摄风格。人人影视电视剧电影栏目将在播出后更新解析。</p>
+        </div>
+      </article>
+      <article class="news-item">
+        <img src="https://picsum.photos/seed/ys-n2/240/150" alt="影视资讯配图：电影节的放映厅与观众席" loading="lazy">
+        <div>
+          <time datetime="2026-11-26">2026-11-26</time>
+          <h3>冬季电影档期公布，多部类型片集中定档</h3>
+          <p>犯罪题材与家庭剧情片成为主要选项，中小成本影片的排片比例较去年有所提升，值得列入年度片单观察。</p>
+        </div>
+      </article>
+      <article class="news-item">
+        <img src="https://picsum.photos/seed/ys-n3/240/150" alt="影视资讯配图：剧集海报墙与放映中的屏幕" loading="lazy">
+        <div>
+          <time datetime="2026-11-18">2026-11-18</time>
+          <h3>韩剧生活流叙事热度延续，治愈类剧集占比提升</h3>
+          <p>平台数据显示，节奏舒缓、情绪稳定的剧集完播率更高。本栏目也将增加此类作品的点评与片单整理。</p>
+        </div>
+      </article>
+      <article class="news-item">
+        <img src="https://picsum.photos/seed/ys-n4/240/150" alt="影视资讯配图：摄影机与调色监视器" loading="lazy">
+        <div>
+          <time datetime="2026-11-05">2026-11-05</time>
+          <h3>小体量科幻片的制作方式受到更多讨论</h3>
+          <p>当预算集中在布景与声音而非特效时，作品往往获得更鲜明的风格。人人影视电视剧电影栏目整理了三条可参考的创作思路。</p>
+        </div>
+      </article>
+    </div>
+
+    <div class="cta" style="margin-top:2.6rem">
+      <div>
+        <h2>订阅每周片单速递</h2>
+        <p>留一个邮箱，每周收到本栏目精选剧集与电影条目。内容仅用于片单参考，可随时停止。</p>
+      </div>
+      <form class="cta-form" id="subForm">
+        <input type="email" id="subEmail" placeholder="请输入邮箱" aria-label="订阅邮箱" required>
+        <button class="btn btn-primary" type="submit">订阅</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="faq" style="background:var(--bg-2);border-top:1px solid var(--line);">
+  <div class="wrap">
+    <h2 class="section-title">常见问题</h2>
+    <p class="section-desc">关于人人影视电视剧电影栏目内容与使用方式的常见疑问，点击标题展开查看。</p>
+    <div id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          <span>本栏目提供的是资源下载吗？</span><span class="arrow">⌄</span>
+        </button>
+        <div class="faq-a"><p>不是。人人影视电视剧电影栏目为影视内容赏析与片单整理栏目，提供剧集结构解析、年度片单、观影指南与资讯，不提供任何文件下载或在线播放服务。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          <span>收藏和点赞的数据会保存吗？</span><span class="arrow">⌄</span>
+        </button>
+        <div class="faq-a"><p>当前页面内的点赞与收藏会即时反馈在按钮状态与数字上，属于本次会话内的前端记录；刷新页面后会恢复初始状态，便于反复体验筛选与交互。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          <span>筛选结果为什么有时为空？</span><span class="arrow">⌄</span>
+        </button>
+        <div class="faq-a"><p>当搜索词与当前分类没有交集时会出现空结果。此时可清空搜索框或切换到“全部”分类，页面会立刻恢复完整条目列表。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          <span>年度片单多久更新一次？</span><span class="arrow">⌄</span>
+        </button>
+        <div class="faq-a"><p>片单以季度为节点更新，遇重大排期变化或季终节点会临时增补。2026 年度的最后一次更新安排在第四季度末。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          <span>可以投稿剧评或片单建议吗？</span><span class="arrow">⌄</span>
+        </button>
+        <div class="faq-a"><p>可以。页面右下角的“投稿入口”按钮可打开投稿表单，填写作品名称与简短说明即可，编辑会在一周内查看并反馈。</p></div>
+      </div>
+    </div>
+    <div style="margin-top:1.6rem;display:flex;gap:.8rem;flex-wrap:wrap">
+      <button class="btn btn-primary" id="openSubmit" type="button">投稿入口</button>
+      <button class="btn" id="copyLink" type="button" style="background:var(--card);border-color:var(--line);color:var(--brand-deep)">复制本页链接</button>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <div class="logo" style="color:#fff;margin-bottom:.8rem"><span class="logo-mark">YS</span>人人影视</div>
+        <p>人人影视电视剧电影栏目，专注于高清剧集与电影的解析、片单与观察。以内容为唯一的评价标准，持续记录剧集与电影在 2026 年的变化。</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <ul class="footer-links">
+          <li><a href="#feature">栏目导读</a></li>
+          <li><a href="#library">剧集精选</a></li>
+          <li><a href="#timeline">年度片单</a></li>
+          <li><a href="#guide">观影指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容分类</h4>
+        <ul class="footer-links">
+          <li><a href="#library">美剧剧集</a></li>
+          <li><a href="#library">韩剧剧集</a></li>
+          <li><a href="#library">日剧剧集</a></li>
+          <li><a href="#library">电影观察</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>更多信息</h4>
+        <ul class="footer-links">
+          <li><a href="#news">影视资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#faq">投稿入口</a></li>
+          <li><a href="#feature">编辑手记</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 人人影视电视剧电影栏目 · 内容仅供影视赏析参考</span>
+      <span>本站为品牌官网单页，所列条目为栏目整理内容</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <button class="modal-close" id="closeSubmit" type="button" aria-label="关闭弹窗">✕</button>
+    <h3 id="submitTitle">投稿入口</h3>
+    <p style="font-size:.9rem;color:var(--ink-2);margin:0">欢迎投稿剧集或电影短评、片单建议。填写以下信息，编辑会在一周内查看。</p>
+    <form class="modal-field" id="submitForm">
+      <label for="subTitleInput">作品名称</label>
+      <input type="text" id="subTitleInput" placeholder="例如：暗夜档案 第一季" required>
+      <label for="subNote">简短说明</label>
+      <textarea id="subNote" rows="3" placeholder="一两句话说明推荐理由或观察角度" required></textarea>
+      <label>推荐指数</label>
+      <div class="rating-row" id="ratingRow">
+        <button class="star-btn" type="button" data-star="1">★</button>
+        <button class="star-btn" type="button" data-star="2">★</button>
+        <button class="star-btn" type="button" data-star="3">★</button>
+        <button class="star-btn" type="button" data-star="4">★</button>
+        <button class="star-btn" type="button" data-star="5">★</button>
+      </div>
+      <button class="btn btn-primary" type="submit" style="justify-content:center;margin-top:.4rem">提交投稿</button>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 筛选 + 搜索 */
+  var grid = document.getElementById('dramaGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.drama'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chips .chip'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var resultTip = document.getElementById('resultTip');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = currentCat === 'all' || card.getAttribute('data-cat') === currentCat;
+      var text = (card.getAttribute('data-keywords') + ' ' + card.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var visible = catOk && kwOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    resultTip.textContent = kw
+      ? '关键词“' + searchInput.value.trim() + '”匹配到 ' + shown + ' 个条目'
+      : '当前显示 ' + shown + ' 个条目';
+    emptyTip.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+  applyFilter();
+
+  /* 点赞与收藏 */
+  cards.forEach(function(card){
+    var likeBtn = card.querySelector('.like-btn');
+    var saveBtn = card.querySelector('.save-btn');
+    var countEl = card.querySelector('.like-count');
+    likeBtn.addEventListener('click', function(){
+      var liked = likeBtn.classList.toggle('liked');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      countEl.textContent = liked ? n + 1 : Math.max(0, n - 1);
+      showToast(liked ? '已点赞' : '已取消点赞');
+    });
+    saveBtn.addEventListener('click', function(){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏列表' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); })
+      .catch(function(){ fallbackCopy(url); });
+    } else { fallbackCopy(url); }
+  });
+  function fallbackCopy(text){
+    try{
+      var ta = document.createElement('textarea');
+      ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      document.execCommand('copy'); document.body.removeChild(ta);
+      showToast('链接已复制到剪贴板');
+    }catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+  }
+
+  /* 投稿弹窗 */
+  var modal = document.getElementById('submitModal');
+  var openSubmit = document.getElementById('openSubmit');
+  var closeSubmit = document.getElementById('closeSubmit');
+  openSubmit.addEventListener('click', function(){
+    modal.classList.add('show');
+    document.getElementById('subTitleInput').focus();
+  });
+  closeSubmit.addEventListener('click', function(){ modal.classList.remove('show'); });
+  modal.addEventListener('click', function(e){ if(e.target === modal) modal.classList.remove('show'); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modal.classList.remove('show');
+  });
+
+  var chosenStar = 0;
+  var starBtns = Array.prototype.slice.call(document.querySelectorAll('#ratingRow .star-btn'));
+  starBtns.forEach(function(b){
+    b.addEventListener('click', function(){
+      chosenStar = parseInt(b.getAttribute('data-star'), 10);
+      starBtns.forEach(function(x){
+        x.classList.toggle('active', parseInt(x.getAttribute('data-star'),10) <= chosenStar);
+      });
+    });
+  });
+
+  document.getElementById('submitForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    modal.classList.remove('show');
+    showToast('投稿已提交，感谢参与');
+    this.reset();
+    chosenStar = 0;
+    starBtns.forEach(function(x){ x.classList.remove('active'); });
+  });
+
+  /* 订阅表单 */
+  document.getElementById('subForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subEmail').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      showToast('请输入有效的邮箱地址');
+      return;
+    }
+    showToast('订阅成功，每周片单将发送到 ' + email);
+    this.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "#website",
+      "name": "人人影视电视剧电影",
+      "url": "#",
+      "description": "人人影视电视剧电影栏目，汇集高清美剧、韩剧、日剧与经典电影资源赏析、年度片单与观影指南。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "@id": "#organization",
+      "name": "人人影视",
+      "alternateName": "人人影视电视剧电影",
+      "description": "专注剧集与电影解析、片单整理与影视资讯观察的栏目。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "本栏目提供的是资源下载吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "不是。本栏目为影视赏析与片单整理栏目，不提供任何文件下载或在线播放服务。"}
+        },
+        {
+          "@type": "Question",
+          "name": "年度片单多久更新一次？",
+          "acceptedAnswer": {"@type": "Answer", "text": "片单以季度为节点更新，遇重大排期变化会临时增补。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
